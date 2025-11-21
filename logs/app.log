@@ -1,0 +1,1018 @@
+2025-11-12 16:20:08,021 - INFO - LangGraph controller initialized successfully.
+2025-11-12 16:20:22,812 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:46:54,860 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:48:41,237 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:52:35,494 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:52:43,892 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:52:50,732 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:52:57,232 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:53:04,974 - INFO - LangGraph controller initialized successfully.
+2025-11-12 17:57:10,491 - INFO - LangGraph controller initialized successfully.
+2025-11-12 18:03:17,847 - INFO - LangGraph controller initialized successfully.
+2025-11-12 18:05:36,440 - INFO - LangGraph controller initialized successfully.
+2025-11-12 18:08:05,800 - INFO - LangGraph controller initialized successfully.
+2025-11-12 18:20:30,122 - INFO - LangGraph controller initialized successfully.
+2025-11-12 18:20:52,659 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:05:19,746 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:10:05,480 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:11:26,646 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:25:03,455 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:25:28,494 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:25:35,921 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:29:12,238 - INFO - LangGraph controller initialized successfully.
+2025-11-17 10:46:10,917 - INFO - LangGraph controller initialized successfully.
+2025-11-17 11:55:44,054 - INFO - LangGraph controller initialized successfully.
+2025-11-17 11:55:48,368 - INFO - LangGraph controller initialized successfully.
+2025-11-17 12:04:22,995 - INFO - LangGraph controller initialized successfully.
+2025-11-17 12:05:06,894 - INFO - LangGraph controller initialized successfully.
+2025-11-17 12:08:53,760 - INFO - LangGraph controller initialized successfully.
+2025-11-17 12:08:57,421 - INFO - LangGraph controller initialized successfully.
+2025-11-17 12:10:55,540 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:12:07,830 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:14:43,250 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:15:53,703 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:16:24,157 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:16:46,497 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:16:52,410 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:20:30,948 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:20:49,694 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:25:08,874 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:28:23,057 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:28:23,338 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-17 12:28:23,338 | ERROR | QueryUnderstandingAgent | Error in QueryUnderstandingAgent: Query is missing in state.
+2025-11-17 12:30:09,712 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:31:09,327 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 12:31:10,277 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-17 12:31:10,277 | INFO | QueryUnderstandingAgent | Processing query: Generate test cases for login module in Sprint 4 for PROJ-123
+2025-11-17 12:31:10,277 | INFO | QueryUnderstandingAgent | Intent identified: generate_test_cases
+2025-11-17 12:47:47,648 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 15:36:08,933 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 15:36:13,952 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 15:51:12,346 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 16:32:25,467 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 16:32:29,469 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 16:32:32,925 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 18:01:46,842 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-17 18:13:37,719 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 10:40:49,491 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 12:18:41,499 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:18:41,500 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:18:41,501 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:18:41,501 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:18:41,502 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:18:41,502 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:18:41,502 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:18:41,503 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:18:41,503 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:18:41,503 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:18:44,363 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:18:44,363 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:18:44,364 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:18:44,365 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:18:44,365 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:18:50,326 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:18:50,327 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:18:50,327 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:18:50,327 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:18:50,328 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:18:50,328 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:18:50,328 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:18:50,328 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:18:50,329 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:18:50,329 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:18:53,869 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:18:53,870 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:19:06,390 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:19:06,391 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:32:48,367 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:32:48,368 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:32:48,368 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:32:48,368 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:32:48,368 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:32:48,368 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:32:48,369 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:32:48,369 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:32:48,369 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:32:48,369 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:44:02,115 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 4
+2025-11-18 12:44:02,116 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:44:02,116 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 11
+2025-11-18 12:44:02,116 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 13
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 15
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 19
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 23
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:44:02,117 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 10
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 17
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 18
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 20
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 22
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 24
+2025-11-18 12:52:18,157 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 26
+2025-11-18 12:52:18,158 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 30
+2025-11-18 12:52:18,158 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 31
+2025-11-18 12:52:18,158 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 32
+2025-11-18 12:56:22,699 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 26
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 33
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 34
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 46
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 12:56:22,700 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:04:47,784 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:08:35,930 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:08:35,930 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:08:35,930 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:08:35,931 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:10:01,392 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:10:01,393 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:10:01,393 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:10:01,393 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:11:15,415 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:11:43,086 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:11:43,115 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:11:52,277 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:11:52,278 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:11:52,292 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:12:22,801 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:12:22,818 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:13:29,785 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:13:29,786 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:13:29,803 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:14:09,681 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:14:09,682 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:14:09,700 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:14:14,210 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:14:14,211 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:14:14,211 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:14:14,211 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:14:14,211 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:14:14,231 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:15:28,623 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 25
+2025-11-18 13:15:28,623 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 35
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 36
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 40
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 42
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 44
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 48
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 49
+2025-11-18 13:15:28,624 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 50
+2025-11-18 13:15:28,639 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 13:33:10,123 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 13:33:10,124 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 13:33:10,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 13:33:10,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 13:33:10,126 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 13:33:10,127 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 13:33:10,128 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 13:33:10,128 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 13:33:10,128 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 13:33:10,128 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 13:33:10,161 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:05:17,459 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:05:17,460 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:18:25,583 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:18:25,584 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:18:25,584 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:18:25,585 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:18:25,585 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:18:25,586 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:18:25,586 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:18:25,586 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:18:25,587 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:18:25,587 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:18:25,646 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:18:34,446 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:18:34,447 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:18:34,447 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:18:34,448 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:18:34,448 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:18:34,448 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:18:34,449 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:18:34,449 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:18:34,450 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:18:34,450 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:18:34,489 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:18:47,412 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:18:47,413 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:20:06,453 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:20:06,454 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:20:06,454 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:20:06,455 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:20:06,455 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:20:06,455 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:20:06,456 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:20:06,457 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:20:06,457 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:20:06,457 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:20:06,506 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:22:34,729 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:22:34,730 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:22:34,761 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:22:47,687 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:22:47,688 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:23:09,281 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:23:09,281 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:23:09,281 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:23:09,282 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:23:09,336 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:23:09,621 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:23:09,621 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:23:28,411 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:23:28,412 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:23:28,458 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:23:31,969 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:23:31,970 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:23:31,970 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:23:31,970 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:23:31,970 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:23:31,971 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:23:31,971 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:23:31,971 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:23:31,971 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:23:31,971 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:23:31,994 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:23:37,901 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:23:37,901 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:28:24,307 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:28:24,308 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:28:24,308 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:28:24,308 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:28:24,309 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:28:24,328 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:28:29,559 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:28:29,560 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:28:29,561 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:28:29,587 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:28:35,823 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:28:35,823 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-18 15:29:02,123 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:29:02,124 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:29:02,125 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:29:02,156 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:30:44,263 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:30:44,263 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:30:44,264 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:30:44,289 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:30:57,380 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:30:57,380 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:30:57,380 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:30:57,380 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:30:57,380 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:30:57,381 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:30:57,381 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:30:57,381 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:30:57,381 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:30:57,381 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:30:57,407 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:31:48,671 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:31:48,672 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:31:48,672 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:31:48,672 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:31:48,672 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:31:48,692 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:32:03,598 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:32:03,599 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:32:03,599 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:32:03,599 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:32:03,599 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:32:03,632 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:33:26,615 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:33:26,616 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:33:26,616 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:33:26,616 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:33:26,617 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:33:26,649 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:35:11,811 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:35:11,811 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 15:35:11,811 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 15:35:11,812 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 15:36:38,856 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:36:38,857 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:36:38,857 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:36:38,857 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:36:38,857 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:36:38,857 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:36:38,858 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:36:38,858 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:36:38,858 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:36:38,858 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:36:38,881 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:37:36,427 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:37:36,442 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:37:36,443 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:37:36,461 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:40:04,881 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:40:04,881 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 15:40:04,881 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 15:40:04,881 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 15:42:40,032 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:42:40,033 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:42:40,034 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:42:40,034 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:42:40,034 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:42:40,060 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:42:59,770 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:42:59,770 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:42:59,770 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:42:59,770 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:42:59,771 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:42:59,796 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:44:46,162 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:44:46,163 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:44:46,195 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:45:18,587 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:45:18,587 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 15:45:18,587 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 15:45:18,588 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 15:54:02,523 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:54:02,524 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:54:02,524 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:54:02,524 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:54:02,525 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:54:02,568 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:54:17,898 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:54:17,900 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:54:17,900 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:54:17,901 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:54:17,901 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:54:17,902 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:54:17,902 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:54:17,902 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:54:17,903 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:54:17,903 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:54:17,955 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:56:07,140 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:56:07,140 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:56:07,140 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:56:07,140 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:56:07,141 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:56:07,165 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:56:24,619 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:56:24,620 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:56:24,644 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:56:30,888 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 28
+2025-11-18 15:56:30,888 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 38
+2025-11-18 15:56:30,888 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 39
+2025-11-18 15:56:30,888 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 41
+2025-11-18 15:56:30,888 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 43
+2025-11-18 15:56:30,889 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 45
+2025-11-18 15:56:30,889 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 47
+2025-11-18 15:56:30,889 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 51
+2025-11-18 15:56:30,889 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 52
+2025-11-18 15:56:30,889 | WARNING | dotenv.main | python-dotenv could not parse statement starting at line 53
+2025-11-18 15:56:30,913 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:56:36,490 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:56:36,491 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 15:56:36,491 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 15:56:36,491 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 15:58:37,843 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 15:58:44,702 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 15:58:44,702 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 15:58:44,702 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 15:58:44,702 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 16:03:15,897 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:03:33,676 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:04:32,009 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:04:53,026 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:05:02,282 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 16:05:02,282 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 16:05:02,282 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-18 16:05:02,282 | INFO | QueryUnderstandingAgent | Final intent: generate_test_cases
+2025-11-18 16:06:56,295 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:12:53,865 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:12:59,978 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 16:12:59,979 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 16:12:59,979 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: cannot access local variable 'llm_output' where it is not associated with a value
+2025-11-18 16:13:13,304 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:13:51,487 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:13:55,286 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 16:13:55,287 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 16:13:55,287 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: cannot access local variable 'llm_output' where it is not associated with a value
+2025-11-18 16:14:18,519 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-18 16:14:24,369 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-18 16:14:24,369 | INFO | QueryUnderstandingAgent | User query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-18 16:14:24,369 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: cannot access local variable 'llm_output' where it is not associated with a value
+    2025-11-18 17:46:44,792 | INFO | app.core.logger | LangGraph controller initialized successfully.
+    2025-11-18 17:46:52,536 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+    2025-11-18 17:46:52,538 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+    2025-11-18 17:46:52,540 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+    2025-11-18 17:46:52,541 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+    2025-11-18 17:46:52,543 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:15:43,113 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:16:31,224 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:16:31,225 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-19 10:16:31,226 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:21:28,919 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:21:28,919 | ERROR | QueryUnderstandingAgent | Fatal error in QueryUnderstandingAgent: Query cannot be empty.
+2025-11-19 10:21:28,920 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:23:11,896 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:23:11,897 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:23:11,897 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:23:11,897 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:23:11,898 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:42:44,878 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:42:47,406 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:43:52,505 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:44:46,584 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:46:04,787 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:46:46,941 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:46:50,667 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:46:50,668 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:46:50,668 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:46:50,669 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:46:50,669 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:47:26,532 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:48:36,662 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:48:40,105 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:48:40,106 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:48:40,106 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:48:40,106 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:48:40,107 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:48:59,460 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:49:13,257 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:49:13,257 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:49:13,258 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:49:13,258 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:49:13,258 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:51:23,674 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:51:29,132 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:51:29,132 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:51:29,133 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:51:29,133 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:51:29,133 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 10:51:48,965 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 10:51:53,514 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 10:51:53,514 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 10:51:53,514 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 10:51:53,514 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 10:51:53,514 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 11:08:22,872 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:45:13,991 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:45:29,449 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:45:57,584 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:46:02,232 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 11:46:02,234 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 11:46:02,235 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 11:46:02,236 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 11:46:02,236 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 11:55:29,464 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:55:36,798 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:56:10,488 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:56:21,811 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 11:56:40,959 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 11:56:40,961 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 11:56:40,961 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-19 11:56:40,961 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 11:56:40,961 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 12:02:12,181 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:02:43,472 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:02:55,217 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:04:45,344 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:05:22,983 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:06:08,994 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:07:05,257 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:08:24,779 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:08:33,652 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 12:08:33,652 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 12:08:33,653 | ERROR | QueryUnderstandingAgent | LLM classification failed: '"intent"'
+2025-11-19 12:08:33,653 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 12:08:33,654 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 12:09:13,351 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:09:16,375 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 12:09:16,375 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 12:09:16,375 | ERROR | QueryUnderstandingAgent | LLM classification failed: '"intent"'
+2025-11-19 12:09:16,376 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 12:09:16,376 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 12:13:28,816 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:13:52,855 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:13:56,851 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:14:59,208 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-19 12:14:59,208 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 12:14:59,208 | ERROR | QueryUnderstandingAgent | LLM classification failed: '"intent"'
+2025-11-19 12:14:59,208 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-19 12:14:59,208 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-19 12:22:58,625 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:34:12,097 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:34:59,430 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:35:09,714 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 12:42:16,381 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 16:25:33,646 | INFO | core.logger | LangGraph controller initialized successfully.
+2025-11-19 16:27:20,311 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 16:28:47,594 | INFO | core.logger | LangGraph controller initialized successfully.
+2025-11-19 16:28:51,293 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:01:03,012 | INFO | core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:01:09,114 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:47:23,058 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:47:24,371 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:48:45,507 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:48:45,507 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:50:30,600 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:50:30,604 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:53:13,100 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:53:13,103 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:57:10,848 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:57:10,849 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:57:37,364 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 17:57:37,367 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 17:59:26,481 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 17:59:26,483 | ERROR | MainApp | Error in /run-agent: 'CompiledStateGraph' object has no attribute 'run'
+2025-11-19 17:59:51,995 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 17:59:51,995 | ERROR | MainApp | Error in /run-agent: 'CompiledStateGraph' object has no attribute 'run'
+2025-11-19 18:00:00,948 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 18:00:00,949 | ERROR | MainApp | Error in /run-agent: 'CompiledStateGraph' object has no attribute 'run'
+2025-11-19 18:00:17,171 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 18:00:17,172 | ERROR | MainApp | Error in /run-agent: 'CompiledStateGraph' object has no attribute 'run'
+2025-11-19 18:04:31,708 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 18:04:31,711 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 18:05:40,009 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 18:06:12,047 | ERROR | MainApp | Error in /run-agent: 'CompiledStateGraph' object has no attribute 'run'
+2025-11-19 18:06:21,906 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 18:11:07,668 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-19 18:11:39,693 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-19 18:11:39,696 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-19 18:11:39,696 | ERROR | MainApp | Error in /run-agent: 'NoneType' object has no attribute 'intent'
+2025-11-20 11:39:52,739 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 11:45:18,554 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-20 11:45:18,558 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-20 11:45:18,559 | ERROR | MainApp | Error in /run-agent: 'NoneType' object has no attribute 'intent'
+2025-11-20 11:45:47,951 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 11:46:31,222 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-20 11:46:33,486 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-20 11:46:35,856 | ERROR | MainApp | Error in /run-agent: 'NoneType' object has no attribute 'intent'
+2025-11-20 11:47:10,888 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 11:47:19,315 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-20 11:47:19,332 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-20 11:47:21,710 | ERROR | MainApp | Error in /run-agent: 'NoneType' object has no attribute 'intent'
+2025-11-20 11:47:31,450 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 11:47:34,369 | INFO | app.core.logger | LangGraph controller initialized successfully.
+2025-11-20 11:47:34,374 | INFO | MainApp | LangGraph controller loaded successfully in main.py
+2025-11-20 12:04:04,881 | INFO | MainApp | Received API request with query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 12:08:21,902 | ERROR | MainApp | Failed to initialize LangGraphController: create_langgraph_controller() missing 1 required positional argument: 'state'
+2025-11-20 14:54:50,667 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 14:54:50,668 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 14:55:31,806 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 14:55:31,808 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 14:55:31,823 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 14:55:31,824 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 14:55:31,826 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 14:55:31,830 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 14:55:31,831 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 14:55:31,836 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 14:55:31,838 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 14:55:31,840 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 14:55:31,841 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 14:55:31,846 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 14:55:31,849 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 14:55:32,603 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 14:55:32,607 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 14:55:32,618 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 14:55:32,620 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 14:55:32,622 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 14:55:32,626 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 14:55:32,628 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:02:59,428 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:02:59,429 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:03:25,042 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:03:25,048 | ERROR | MainApp | Error occurred in /run-agent: 1 validation error for State
+intent
+  Input should be a valid string [type=string_type, input_value=[None], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-20 15:03:33,827 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:03:33,830 | ERROR | MainApp | Error occurred in /run-agent: 1 validation error for State
+intent
+  Input should be a valid string [type=string_type, input_value=[None], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-20 15:09:52,227 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:09:52,228 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:13:51,496 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:13:51,501 | ERROR | MainApp | Error occurred in /run-agent: 1 validation error for State
+intent
+  Input should be a valid string [type=string_type, input_value=<class 'str'>, input_type=type]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-20 15:13:58,148 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:13:58,151 | ERROR | MainApp | Error occurred in /run-agent: 1 validation error for State
+intent
+  Input should be a valid string [type=string_type, input_value=<class 'str'>, input_type=type]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-20 15:18:55,072 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:18:55,074 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:19:00,310 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:19:00,317 | ERROR | MainApp | Error occurred in /run-agent: 1 validation error for State
+intent
+  Input should be a valid string [type=string_type, input_value=<class 'dict'>, input_type=type]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-20 15:23:32,983 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:23:32,995 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:23:40,265 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:23:40,270 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:23:40,318 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:23:40,324 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:23:40,328 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:23:40,334 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:23:40,338 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:23:40,348 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:23:40,353 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:23:40,357 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:23:40,360 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:23:40,366 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:23:40,369 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:23:42,407 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:23:42,415 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:23:42,472 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:23:42,481 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:23:42,482 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:23:42,489 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:23:42,491 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:24:50,532 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:24:50,533 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:25:04,845 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:25:04,848 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:25:04,867 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:25:04,871 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:25:04,875 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:25:04,877 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:25:04,879 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:25:04,882 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:25:04,883 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:25:04,884 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:25:04,886 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:25:04,890 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:25:04,892 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:25:05,887 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:25:05,890 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:25:05,904 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:25:05,908 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:25:05,909 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:25:05,913 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:25:05,914 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:25:38,161 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:25:38,162 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:25:53,856 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:25:53,861 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:25:53,877 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:25:53,877 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:25:53,879 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:25:53,885 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:25:53,886 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:25:53,891 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:25:53,894 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:25:53,898 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:25:53,899 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:25:53,908 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:25:53,910 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:25:55,005 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:25:55,009 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:25:55,033 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:25:55,038 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:25:55,040 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:25:55,046 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:25:55,048 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:26:21,620 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:26:21,622 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:26:41,851 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:26:41,853 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:26:41,881 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:26:41,882 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:26:41,883 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:26:41,887 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:26:41,888 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:26:41,893 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:26:41,895 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:26:41,897 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:26:41,898 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:26:41,902 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:26:41,903 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:26:43,113 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:26:43,116 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:26:43,134 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:26:43,137 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:26:43,138 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:26:43,143 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:26:43,144 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:33:50,488 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:33:50,489 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:34:01,519 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:34:01,520 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:34:01,529 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:34:01,530 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:34:01,530 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:34:01,532 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:34:01,533 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:34:01,534 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:34:01,535 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:34:01,535 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:34:01,536 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:34:01,537 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:34:01,537 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:34:01,928 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:34:01,932 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:34:01,941 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:34:01,942 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:34:01,943 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:34:01,945 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:34:01,946 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-20 15:58:56,759 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-20 15:58:56,761 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-20 15:59:27,891 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:59:27,893 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-20 15:59:27,912 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-20 15:59:27,913 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-20 15:59:27,914 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-20 15:59:27,921 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-20 15:59:27,923 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-20 15:59:27,927 | INFO | JiraAgent | JiraAgent triggered
+2025-11-20 15:59:27,929 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-20 15:59:27,930 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-20 15:59:27,931 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-20 15:59:27,936 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-20 15:59:27,939 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-20 15:59:28,554 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:59:28,557 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-20 15:59:28,567 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-20 15:59:28,571 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-20 15:59:28,573 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-20 15:59:28,576 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-20 15:59:28,578 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-21 10:20:16,580 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-21 10:20:16,582 | INFO | MainApp | LangGraphController initialized successfully inside main.py
+2025-11-21 10:20:55,214 | INFO | MainApp | Received API query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-21 10:20:55,219 | INFO | LangGraphController | LangGraph pipeline started.
+2025-11-21 10:20:55,260 | INFO | QueryUnderstandingAgent | QueryUnderstandingAgent triggered
+2025-11-21 10:20:55,263 | INFO | QueryUnderstandingAgent | Processing user query: Generate test cases for PROJ-123 login module in Sprint 8
+2025-11-21 10:20:55,267 | ERROR | QueryUnderstandingAgent | LLM classification failed: '\n  "intent"'
+2025-11-21 10:20:55,272 | INFO | QueryUnderstandingAgent | Final identified intent: generate_test_cases
+2025-11-21 10:20:55,275 | INFO | QueryUnderstandingAgent | State validated & returned by QueryUnderstandingAgent
+2025-11-21 10:20:55,286 | INFO | JiraAgent | JiraAgent triggered
+2025-11-21 10:20:55,289 | INFO | JiraAgent | Extracted Jira issue key: PROJ-123
+2025-11-21 10:20:55,290 | INFO | JiraAgent | Calling MCP to fetch Jira story: PROJ-123
+2025-11-21 10:20:55,292 | INFO | JiraAgent | Jira MCP response received for PROJ-123
+2025-11-21 10:20:55,299 | INFO | SummarizationAgent | SummarizationAgent triggered
+2025-11-21 10:20:55,301 | INFO | SummarizationAgent | Calling LLM to summarize Jira story.
+2025-11-21 10:20:57,482 | ERROR | LLMClient | OpenRouter LLM error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-21 10:20:57,489 | ERROR | SummarizationAgent | SummarizationAgent error: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-21 10:20:57,518 | ERROR | SummarizationAgent | Traceback (most recent call last):
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 26, in __call__
+    summary = self._summarize_text(story_text)
+  File "c:\Users\sumanth.devadiga\OneDrive - SLK SOFTWARE PRIVATE LIMITED\Documents\test_projects\agentic_testcase_chatbot\app\agents\summarization_agent\summarizer_agent.py", line 70, in _summarize_text
+    raise ValueError(f"LLM summarization failed: {llm_response['error']}")
+ValueError: LLM summarization failed: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
+
+2025-11-21 10:20:57,526 | INFO | TestCaseAgent | TestCaseAgent triggered
+2025-11-21 10:20:57,527 | WARNING | TestCaseAgent | No summary found — cannot generate test cases.
+2025-11-21 10:20:57,533 | INFO | LangGraphController | LangGraph pipeline completed.
+2025-11-21 10:20:57,535 | ERROR | MainApp | Error occurred in /run-agent: 'dict' object has no attribute 'intent'
+2025-11-21 10:29:28,165 | INFO | LangGraphController | LangGraph controller initialized successfully.
+2025-11-21 10:29:28,166 | INFO | MainApp | LangGraphController initialized successfully inside main.py

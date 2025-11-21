@@ -1,0 +1,3 @@
+@echo off
+echo Starting FastAPI server...
+uvicorn app.main:app --reload
